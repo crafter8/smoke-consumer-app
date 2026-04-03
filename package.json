@@ -1,0 +1,20 @@
+{
+  "name": "external-sdk-smoke-consumer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node ./check.mjs"
+  },
+  "dependencies": {
+    "@crafter8/sdk": "next"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crafter8/smoke-consumer-app.git"
+  },
+  "homepage": "https://github.com/crafter8/smoke-consumer-app",
+  "bugs": {
+    "url": "https://github.com/crafter8/smoke-consumer-app/issues"
+  }
+}
